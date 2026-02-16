@@ -1,0 +1,11 @@
+# Python / FastAPI
+venv/
+__pycache__/
+*.pyc
+
+# Node / React
+node_modules/
+dist/
+.env
+.env.local
+env/
